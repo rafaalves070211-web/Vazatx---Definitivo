@@ -39,15 +39,16 @@
     </div>
   </div>
 </nav>
-
 <div class="modo-container">
     <button id="alternar-modo" type="button">
         Ativar modo sério
     </button>
 </div>
 
+
+
 <div >
-    <div class="Saiba_mais" >
+    <div class="Saiba_mais" data-noticia="SB7">
         <p>Congresso dos EUA discute regras para data centers diante da alta no consumo de energia
 
 Data: 9 de novembro de 2026
@@ -63,8 +64,19 @@ A proposta busca estabelecer mecanismos para evitar que outros consumidores seja
 Entretanto, o projeto enfrenta críticas. Alguns grupos ambientais e parlamentares argumentam que a iniciativa pode facilitar a construção de novas instalações sem garantias suficientes sobre seus impactos ambientais e energéticos.
 
 A discussão demonstra como a expansão dos data centers deixou de ser apenas uma questão tecnológica e passou a influenciar debates sobre energia, economia e planejamento urbano. A proposta ainda está em tramitação e não representa uma regra já aprovada.</p>
-    </div>
+    <button type="button" class="botao-energia" data-depositar-energia>
+    Depositar energia
+</button>
+<p class="contador-energia">
+    Energias depositadas: <span data-contador-energia>0</span>
+</p>
 </div>
+</div>
+
+
+
+
+
 <script src="../js/script.js"></script>
 </body>
 </html>

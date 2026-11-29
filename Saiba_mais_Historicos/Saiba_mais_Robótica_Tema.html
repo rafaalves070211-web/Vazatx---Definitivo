@@ -39,15 +39,16 @@
     </div>
   </div>
 </nav>
-
 <div class="modo-container">
     <button id="alternar-modo" type="button">
         Ativar modo sério
     </button>
 </div>
 
+
+
 <div >
-    <div class="Saiba_mais">
+    <div class="Saiba_mais" data-noticia="SB17">
     <p>
 
 A robótica humanoide é um campo da engenharia e da robótica que busca desenvolver máquinas com características semelhantes às do corpo humano.
@@ -61,8 +62,19 @@ Com o passar das décadas, os avanços em inteligência artificial, sensores, mo
 Atualmente, a robótica humanoide é pesquisada para aplicações como assistência a pessoas, atividades industriais, pesquisa científica e interação social.
 
 Apesar dos avanços, ainda existem desafios importantes, como equilíbrio, autonomia energética, precisão dos movimentos e capacidade de compreender situações complexas.</p>
-    </div>
+    <button type="button" class="botao-energia" data-depositar-energia>
+    Depositar energia
+</button>
+<p class="contador-energia">
+    Energias depositadas: <span data-contador-energia>0</span>
+</p>
 </div>
+</div>
+
+
+
+
+
 <script src="../js/script.js"></script>
 </body>
 </html>

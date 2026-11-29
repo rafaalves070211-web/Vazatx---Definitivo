@@ -40,15 +40,16 @@
     </div>
   </div>
 </nav>
+<div class="modo-container">
+    <button id="alternar-modo" type="button">
+        Ativar modo sério
+    </button>
+</div>
 
-   <div class="modo-container">
-       <button id="alternar-modo" type="button">
-           Ativar modo sério
-       </button>
-   </div>
+
 
    <div >
-    <div class="Saiba_mais" >
+    <div class="Saiba_mais" data-noticia="SB3">
         <p>Cientistas descobrem maneira de quase dobrar a capacidade de baterias de sódio
 
 19 de fevereiro de 2026
@@ -80,8 +81,19 @@ Apesar disso, ainda existem desafios relacionados à densidade energética, dura
 A descoberta da Universidade de Surrey representa um avanço importante, mas ainda são necessários novos estudos e desenvolvimentos para transformar os resultados de laboratório em produtos comerciais.
 
 No futuro, essa tecnologia poderá contribuir principalmente para sistemas de armazenamento de energia renovável e, potencialmente, para aplicações relacionadas ao tratamento de água.
-    </div>
+    <button type="button" class="botao-energia" data-depositar-energia>
+    Depositar energia
+</button>
+<p class="contador-energia">
+    Energias depositadas: <span data-contador-energia>0</span>
+</p>
 </div>
+</div>
+
+
+
+
+
 <script src="../js/script.js"></script>
 </body>
 </html>

@@ -40,12 +40,45 @@
     </div>
   </div>
 </nav>
-
 <div class="modo-container">
     <button id="alternar-modo" type="button">
         Ativar modo sério
     </button>
 </div>
+<div class="quiz-container">
+    <h1>Quiz de Tecnologia</h1>
+    <p>Teste seus conhecimentos em tecnologia com nosso quiz interativo. Escolha a dificuldade e comece a responder!</p>
+<select id="dificuldade">
+    <option value="" selected disabled>Selecione uma dificuldade</option>
+    <option value="facil">Fácil</option>
+    <option value="medio">Médio</option>
+    <option value="dificil">Difícil</option>
+    <option value="entusiasta">Entusiasta</option>
+</select>
+<div class="informacoes-partida">
+    <p>Energias disponíveis: <span id="energias-disponiveis">0</span></p>
+
+  
+    
+   <div id="area-perguntas">
+    <h2>Perguntas do Quiz</h2>
+
+    <div id="lista-perguntas"></div>
+
+    <button id="responder-pergunta" type="button">
+        Responder
+    </button>
+</div>
+
+    
+</div>
+
+    <button id="abandonar-partida" type="button">
+        Abandonar partida
+    </button>
+</div>
+</div>
+
 <script src="./js/script.js"></script>
 </body>
 </html>

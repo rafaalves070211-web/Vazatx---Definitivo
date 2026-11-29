@@ -40,15 +40,16 @@
     </div>
   </div>
 </nav>
+<div class="modo-container">
+    <button id="alternar-modo" type="button">
+        Ativar modo sério
+    </button>
+</div>
 
-   <div class="modo-container">
-       <button id="alternar-modo" type="button">
-           Ativar modo sério
-       </button>
-   </div>
+
 
    <div >
-    <div class="Saiba_mais" >
+    <div class="Saiba_mais" data-noticia="SB9">
         <p>Ataque hacker atinge gerenciador de senhas mSecure e empresa recomenda troca de credenciais
 
 Data: 4 de novembro de 2026
@@ -67,8 +68,19 @@ O caso chamou a atenção porque gerenciadores de senhas são justamente ferrame
 
 A situação reforça a importância de utilizar senhas mestras fortes, autenticação adicional e serviços que mantenham políticas transparentes de segurança.</p>
 
-    </div>
+    <button type="button" class="botao-energia" data-depositar-energia>
+    Depositar energia
+</button>
+<p class="contador-energia">
+    Energias depositadas: <span data-contador-energia>0</span>
+</p>
 </div>
+</div>
+
+
+
+
+
 <script src="../js/script.js"></script>
 </body>
 </html>

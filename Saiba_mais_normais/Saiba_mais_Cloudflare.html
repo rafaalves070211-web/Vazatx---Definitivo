@@ -40,15 +40,16 @@
     </div>
   </div>
 </nav>
+<div class="modo-container">
+    <button id="alternar-modo" type="button">
+        Ativar modo sério
+    </button>
+</div>
 
-   <div class="modo-container">
-       <button id="alternar-modo" type="button">
-           Ativar modo sério
-       </button>
-   </div>
+
 
    <div>
-      <div class="Saiba_mais" >
+<div class="Saiba_mais" data-noticia="SB4">
         <p>Em 9 de julho de 2026, a Cloudflare anunciou melhorias no recurso de monitoramento de dispositivos do Cloudflare One Client, permitindo que equipes de tecnologia acompanhem informações sobre a qualidade da conexão Wi-Fi e o desempenho dos equipamentos.
 
 A atualização permite visualizar indicadores como intensidade do sinal Wi-Fi, velocidade de transmissão e recebimento de dados, estado da conexão e utilização de recursos do dispositivo, incluindo processador, memória e armazenamento.
@@ -60,8 +61,19 @@ O recurso faz parte do Digital Experience Monitoring (DEX), uma solução da Clo
 Segundo a empresa, as novas análises estão disponíveis sem custo adicional para clientes do Cloudflare One.
 
 A novidade demonstra como ferramentas de monitoramento podem ajudar equipes de TI a identificar falhas de conectividade, acompanhar a saúde dos dispositivos e melhorar o funcionamento das redes utilizadas pelas organizações.</p>
-    </div>
+    <button type="button" class="botao-energia" data-depositar-energia>
+    Depositar energia
+</button>
+<p class="contador-energia">
+    Energias depositadas: <span data-contador-energia>0</span>
+</p>
 </div>
+</div>
+
+
+
+
+
 <script src="../js/script.js"></script>
 </body>
 </html>

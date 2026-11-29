@@ -37,14 +37,16 @@
         </li>
       </ul>
     </div>
-    <script src="../js/script.js"></script>
-    </body>
-    </html>
-  </div>
+</div>
 </nav>
+<div class="modo-container">
+    <button id="alternar-modo" type="button">
+        Ativar modo sério
+    </button>
+</div>
 
 <div >
-    <div class="Saiba_mais" >
+    <div class="Saiba_mais" data-noticia="monitoramento-ambiental-inteligente">
         <p>Senado aprova projeto que prevê uso de IA e drones na proteção ambiental
 
 Data: 4 de novembro de 2026
@@ -58,5 +60,18 @@ A tecnologia também poderá ser utilizada na recuperação de áreas prejudicad
 Apesar da automação, o texto estabelece que decisões com consequências jurídicas não poderão depender exclusivamente de sistemas automatizados. A aplicação de sanções deverá contar com validação humana, além de respeitar a legislação ambiental e a proteção de dados pessoais.
 
 A proposta ainda precisa passar por outras etapas de análise no Congresso Nacional. Se aprovada, poderá ampliar o uso da tecnologia na fiscalização e preservação ambiental brasileira.</p>
-    </div>
+
+<button type="button" class="botao-energia" data-depositar-energia>
+    Depositar energia
+</button>
+<p class="contador-energia">
+    Energias depositadas: <span data-contador-energia>0</span>
+</p>
 </div>
+</div>
+
+
+
+<script src="../js/script.js"></script>
+</body>
+</html>

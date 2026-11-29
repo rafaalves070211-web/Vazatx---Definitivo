@@ -40,15 +40,16 @@
     </div>
   </div>
 </nav>
+<div class="modo-container">
+    <button id="alternar-modo" type="button">
+        Ativar modo sério
+    </button>
+</div>
 
-   <div class="modo-container">
-       <button id="alternar-modo" type="button">
-           Ativar modo sério
-       </button>
-   </div>
+
 
    <div >
-   <div class="Saiba_mais" >
+   <div class="Saiba_mais" data-noticia="SB6">
         <p>Milhares protestam contra expansão de data centers de IA na Escócia
 
 Data: 15 de novembro de 2026
@@ -66,8 +67,19 @@ Os grupos contrários aos projetos defendem que o governo realize consultas púb
 O governo escocês informou que pretende publicar novas orientações para o planejamento de data centers até o final de 2026. Também estabeleceu exigências de avaliação de impacto ambiental para novos projetos com capacidade superior a 50 megawatts.
 
 O episódio demonstra que a expansão da inteligência artificial não envolve apenas avanços tecnológicos. A construção da infraestrutura necessária para manter esses sistemas funcionando também levanta debates sobre sustentabilidade, consumo de energia e participação da população nas decisões sobre grandes empreendimentos.</p>
-    </div>
+    <button type="button" class="botao-energia" data-depositar-energia>
+    Depositar energia
+</button>
+<p class="contador-energia">
+    Energias depositadas: <span data-contador-energia>0</span>
+</p>
 </div>
+</div>
+
+
+
+
+
 <script src="../js/script.js"></script>
 </body>
 </html>

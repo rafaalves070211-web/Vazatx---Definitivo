@@ -40,15 +40,16 @@
     </div>
   </div>
 </nav>
+<div class="modo-container">
+    <button id="alternar-modo" type="button">
+        Ativar modo sério
+    </button>
+</div>
 
-   <div class="modo-container">
-       <button id="alternar-modo" type="button">
-           Ativar modo sério
-       </button>
-   </div>
+
 
    <div >
-    <div class="Saiba_mais" >
+    <div class="Saiba_mais" data-noticia="SB5">
         <p>Expansão dos data centers gera preocupação com o consumo de energia no mundo
 
 Data: 11 de novembro de 2026
@@ -66,8 +67,19 @@ O aumento da demanda pode pressionar redes elétricas, exigir a construção de 
 Para enfrentar esses desafios, empresas estão investindo em fontes renováveis, equipamentos mais eficientes, sistemas avançados de refrigeração e alternativas de geração de energia próximas às instalações.
 
 O desafio será permitir que a infraestrutura digital continue crescendo sem comprometer o abastecimento elétrico, os recursos naturais e os custos pagos pela população.</p>
-    </div>
+    <button type="button" class="botao-energia" data-depositar-energia>
+    Depositar energia
+</button>
+<p class="contador-energia">
+    Energias depositadas: <span data-contador-energia>0</span>
+</p>
 </div>
+</div>
+
+
+
+
+
 <script src="../js/script.js"></script>
 </body>
 </html>

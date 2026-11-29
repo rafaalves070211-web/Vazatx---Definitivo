@@ -144,8 +144,11 @@ body {
 }
 
 body.modo-serio {
-    background-image: none;
-    background-color: #777777ab;
+    background-image: url('../img/FundoSerio2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
 
 body.modo-serio nav {
@@ -171,7 +174,7 @@ body.modo-serio h1 {
 body.modo-serio .card1,
 body.modo-serio .card2,
 body.modo-serio .card3 {
-    background-color: #FFFFFF;
+    background-color: #ffffff82;
     color: #000000;
     border-radius: 5px;
     overflow: hidden;
