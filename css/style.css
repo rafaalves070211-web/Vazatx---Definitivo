@@ -223,3 +223,26 @@ body.button {
     border-radius: 5px;
     overflow: hidden;
 }
+
+.botao-secreto {
+    
+   
+    width: 14px!important;
+    height: 14px!important;
+    max-width: 14px!important;
+    max-height: 14px!important;
+    padding: 0!important;
+    overflow: hidden!important;
+    
+    
+}
+
+.botao-secreto img {
+    
+    width: 14px!important;
+    height: 14px!important;
+    max-width: 14px!important;
+    max-height: 14px!important;
+display: block;
+object-fit: contain;
+}

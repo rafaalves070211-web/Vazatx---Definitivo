@@ -1092,3 +1092,33 @@ if (botaoResponder) {
     });
 
 }
+
+const botaoSecreto = document.querySelector("#botao-secreto");
+const painelSecreto = document.querySelector("#painel-secreto");
+
+if (botaoSecreto && painelSecreto) {
+
+    botaoSecreto.addEventListener("click", function() {
+
+        painelSecreto.hidden = !painelSecreto.hidden;
+
+    });
+
+}
+
+const senhaSecreta = document.querySelector("#senha-secreta");
+const entrarSecreto = document.querySelector("#entrar-secreto");
+const mensagemSecreta = document.querySelector("#mensagem-secreta");
+
+if (senhaSecreta && entrarSecreto && mensagemSecreta) {
+    entrarSecreto.addEventListener("click", function() {
+
+        if (senhaSecreta.value === "071111") {
+            window.location.href = "Segredo.html";
+        } else {
+            mensagemSecreta.textContent = "Senha incorreta!";
+            senhaSecreta.value = "";
+        }
+
+    });
+}

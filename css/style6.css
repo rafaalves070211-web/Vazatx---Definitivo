@@ -40,6 +40,11 @@ h2{
   font-family: 'Quantico', sans-serif;
 }
 
+h3{
+  color: #00ffc8;
+  font-family: 'Quantico', sans-serif;
+}
+
 h1{
   color: #00ffc8;
   font-family: 'Quantico', sans-serif;
@@ -217,4 +222,38 @@ body.button {
     text-align: center;
     border-radius: 5px;
     overflow: hidden;
+}
+
+#botao-secreto {
+    position: fixed !important;
+    top: 12px;
+    right: 12px;
+    width: 30px !important;
+    height: 30px !important;
+    min-width: 30px !important;
+    padding: 0 !important;
+    border: none !important;
+    background: transparent !important;
+    opacity: 0.85;
+    cursor: pointer;
+    z-index: 9999;
+    overflow: hidden;
+}
+
+#botao-secreto img {
+    display: block !important;
+    width: 30px !important;
+    height: 30px !important;
+    max-width: 30px !important;
+    max-height: 30px !important;
+    object-fit: contain;
+}
+
+.qrcode img {
+    width: 350px !important;
+    max-width: 70vw;
+    height: auto;
+    display: block;
+    margin: 25px auto;
+    object-fit: contain;
 }
